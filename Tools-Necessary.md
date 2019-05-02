@@ -11,3 +11,5 @@
 [Using a Catkin Workspace](http://wiki.ros.org/catkin/Tutorials/using_a_workspace)
 
 [Catkin Workspace Commands](https://catkin-tools.readthedocs.io/en/latest/verbs/catkin_build.html)
+
+[When You Ultimately Accidentally Deleted A Git Branch](https://confluence.atlassian.com/bbkb/how-to-restore-a-deleted-branch-765757540.html)
