@@ -13,3 +13,5 @@
 [Catkin Workspace Commands](https://catkin-tools.readthedocs.io/en/latest/verbs/catkin_build.html)
 
 [When You Ultimately Accidentally Deleted A Git Branch](https://confluence.atlassian.com/bbkb/how-to-restore-a-deleted-branch-765757540.html)
+
+[You need WiringPi and for some reason it's not already installed](http://wiringpi.com/download-and-install/)
